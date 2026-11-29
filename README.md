@@ -163,3 +163,13 @@ The real-browser checks are in `e2e/` (`flow`, `cors`, `transfer`, `account`, `s
 `SERVER_URL` and `GOOGLE_CLIENT_ID` in `extension/lib/config.js` point to the MultiList server and its Google OAuth client. The E2E checks replace both with local test values. For a build that talks to no server, set them to empty strings: while `SERVER_URL` is empty, nothing is sent to the MultiList server. While either one is empty, the sign-in screens are hidden. The `key` in `manifest.json` fixes the extension ID, because the OAuth redirect URI needs a stable ID.
 
 `npm run package` builds `dist/multilist-<version>.zip` for the Chrome Web Store. The zip leaves out the `key`, because the store gives the item its own key.
+
+## License
+
+MultiList for TradingView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+- You can use, study and change the code for personal and other noncommercial purposes.
+- You can share the code and your changes for noncommercial purposes. Include the `LICENSE` file, with its `Required Notice` line.
+- Commercial use is not allowed.
+
+The noncommercial limit is not because we want to keep the code closed. It is because of the TradingView terms. Section 12 of those terms restricts the distribution of browser extensions that use internal TradingView endpoints (see [Limits](#limits)). A license that allows free commercial redistribution would make that risk larger for everyone. Contributions and forks for personal use are welcome.

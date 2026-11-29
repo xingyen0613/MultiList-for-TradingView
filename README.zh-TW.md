@@ -161,3 +161,13 @@ npm test
 `extension/lib/config.js` 裡的 `SERVER_URL` 和 `GOOGLE_CLIENT_ID` 指向 MultiList 的伺服器和它的 Google OAuth client。E2E 測試會把兩者換成本機的測試值。如果要一個不連任何伺服器的版本，把兩者改成空字串：`SERVER_URL` 是空的時候，不會有任何資料送到 MultiList 的伺服器。只要其中一個是空的，登入畫面就會隱藏。`manifest.json` 裡的 `key` 用來固定插件 ID，因為 OAuth redirect URI 需要固定的 ID。
 
 `npm run package` 會產生上架用的 `dist/multilist-<版本>.zip`。zip 裡的 manifest 沒有 `key`，因為商店會給插件自己的 key。
+
+## 授權
+
+MultiList for TradingView 採用 [PolyForm Noncommercial License 1.0.0](LICENSE) 授權。
+
+- 你可以為了個人或其他非商業用途，使用、研究和修改程式碼。
+- 你可以為了非商業用途分享程式碼和你的修改。分享時要附上 `LICENSE` 檔，包含裡面的 `Required Notice` 那一行。
+- 不允許商業用途。
+
+限制商業用途不是因為我們不願意開放程式碼，而是因為 TradingView 的條款。條款第 12 條限制散布使用 TradingView 內部端點的瀏覽器插件（見[限制](#限制)）。如果授權允許自由的商業散布，每個人承擔的風險都會變大。歡迎個人用途的貢獻和 fork。
